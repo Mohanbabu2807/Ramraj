@@ -1,0 +1,59 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+h3{
+    text-align: center;
+    padding-top: 50px;
+}
+.c1 img , .c2 img, .c3 img{
+    height: 300px;
+    width: 300px;
+    border-style: solid;
+}
+.c1 ,.c2 , .c3 {
+    height: 300px;
+    width: 300px;
+}
+.col7{
+    display: flex;
+    padding-top: 80px;
+    padding-left: 180px;
+}
+.c2 ,.c5,.c8{
+    
+    margin-left: 100px;
+}
+.c3 ,.c6 , .c9{
+   
+    margin-left: 100px;
+}
+.col8{
+    display: flex;
+    padding-top: 200px;
+    padding-left: 180px;
+}
+.c4 img ,.c5 img, .c6 img {
+     height: 300px;
+    width: 300px;
+    border-style: solid;
+
+}
+.c4 ,.c5,.c6 {
+     height: 300px;
+    width: 300px;
+
+}
+.col9{
+     display: flex;
+    padding-top: 200px;
+    padding-left: 180px;
+}
+.c7 img , .c8 img , .c9 img{
+    height: 300px;
+    width: 300px;
+    border-style: solid;
+}
+.c7,.c8,.c9 {
+    height: 300px;
+    width: 300px;
+}

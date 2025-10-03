@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+ul {
+    float: right;
+    padding-right: 100px;
+
+}
+
+ul li {
+    display: inline;
+    padding: 10px;
+
+}
+
+.navbar {
+    background-color: rgb(64, 68, 72);
+    color: aliceblue;
+
+}
+
+img {
+    height: 15vh;
+    width: 20vh;
+}
+
+input {
+    border-color: black;
+    color: black;
+    height: 6vh;
+    width: 450px;
+}
+
+label {
+    font-weight: bold;
+}

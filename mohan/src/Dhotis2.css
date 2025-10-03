@@ -1,0 +1,50 @@
+body{
+    background-color: rgb(207, 205, 203);
+}
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+h3{
+    text-align: center;
+    padding-top: 100px;
+    font-size:250%;
+}
+.c1 img , .c2 img, .c3 img{
+    height: 350px;
+    width: 300px;
+     border-style: solid;
+   
+    
+}
+.c1 ,.c2 , .c3 {
+    height: 320px;
+    width: 300px;
+   
+   
+    
+}
+.col1{
+      display: flex;
+    padding-top: 100px;
+    padding-left: 200px;
+}
+.c4 img , .c5 img, .c6 img{
+    height: 350px;
+    width: 300px;
+     border-style: solid;
+    
+}
+.c4 ,.c5 , .c6 {
+    height: 320px;
+    width: 300px;
+    
+}
+.col2{
+      display: flex;
+    padding-top: 200px;
+    padding-left: 100px;
+}
+.col3 nav{
+    padding-top: 200px;
+   padding-right: 500px;
+}
